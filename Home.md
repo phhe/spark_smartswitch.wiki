@@ -15,7 +15,7 @@ The SmartSwitch is a input device for (local) network components realized with a
 ## Functionality
 The Button are triggered with single click, double click or holding.
 
-The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/) (currently not working in combination with the HTTP Client)
+The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/).
 
 ## Software modules
 Initial there are modules for the following network devices:
@@ -37,4 +37,4 @@ It is possible to create a own module to connect the Buttons to.
 
 # SmartSwitch PCB
 Eagle Files are available at [https://github.com/Trekky12/SmartSwitchPCB](https://github.com/Trekky12/SmartSwitchPCB)
-![](https://raw.githubusercontent.com/Trekky12/SmartSwitchPCB/master/SmartSwitch2.png)
+![](https://raw.githubusercontent.com/Trekky12/SmartSwitchPCB/master/SmartSwitch.png)
