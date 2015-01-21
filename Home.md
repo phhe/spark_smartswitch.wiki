@@ -18,9 +18,9 @@ The Button are triggered with single click, double click or holding.
 The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/).
 
 * WS2812B LEDs: 
-`curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"`
+    curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"
 * normal LEDs: 
-`curl https://api.spark.io/v1/devices/<device_id>/led -d access_token=<access_token> -d "args=<LEDNumber>,<HIGH or LOW>"`
+    curl https://api.spark.io/v1/devices/<device_id>/led -d access_token=<access_token> -d "args=<LEDNumber>,<HIGH or LOW>"
 
 ## Software modules
 Initial there are modules for the following network devices:
