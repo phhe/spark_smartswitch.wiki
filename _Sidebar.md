@@ -7,6 +7,7 @@
 
 # Spark 
 
+* [[Spark Readme|readme]]
 * [[Building Core Firmware|Building-Firmware-for-the-Core]]
 * [[Getting Started|Getting-Started]]
 * [[Building Firmware for the Core|Building-Firmware-for-the-Core]]
