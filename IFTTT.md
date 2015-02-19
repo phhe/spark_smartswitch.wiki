@@ -1,7 +1,11 @@
+# SmartSwitch meets IFTTT
+
+You can use your SmartSwitch to trigger Events on IFTTT and you can turn on and off LEDs or change colors (SmartSwitch Mobile only) based on IFTTT events. This section describes how to setup your SmartSwitch and IFTTT. This feature is based on the spark cloud IFTTT integration, details can be found at [Spark.io IFFTT](https://www.spark.io/ifttt).
+
+
 # Accessing the LEDs from IFTTT
 
-
-You can use your SmartSwitch to trigger Events on IFTTT and you can turn on and off LEDs or change colors (SmartSwitch Mobile only) based on IFTTT events. This section describes how to setup your SmartSwitch and IFTTT.
+This section helps you to setup the LEDs and bind them to IFTTT events.
 
 ## On your SmartSwitch
 
@@ -30,6 +34,8 @@ Just create a new Action with the settings below
 ![ifttt action rexample](images/ifttt_action.png)
 
 # Trigger IFTTT Actions
+
+This section guides through the setup of the SmartSwitch as IFTTT trigger.
 
 ## On your SmartSwitch
 
