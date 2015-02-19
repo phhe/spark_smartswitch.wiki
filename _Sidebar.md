@@ -1,7 +1,7 @@
 # Smartswitch 
 
 * [[Configuration|Configuration]]
-* [[IFTTT|IFTTT]]
+* [[IFTTT Setup|IFTTT]]
 
 
 
