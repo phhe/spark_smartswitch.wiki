@@ -1,6 +1,8 @@
 # Accessing the LEDs from IFTTT
 
 
+You can use your SmartSwitch to trigger Events on IFTTT and you can turn on and off LEDs or change colors (SmartSwitch Mobile only) based on IFTTT events. This section describes how to setup your SmartSwitch and IFTTT.
+
 ## On your SmartSwitch
 
 As the LEDs are already available from the cloud, there is no need to modify the firmware.
