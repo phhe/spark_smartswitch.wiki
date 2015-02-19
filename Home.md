@@ -57,7 +57,8 @@ Initial there are modules for the following network devices:
   * read Request from server
  
 In progress:
-* Philips Hue
+
+* Philips Hue (already possible through IFTTT, planned as local client)
   * On/Off
   * Dimm  
 
