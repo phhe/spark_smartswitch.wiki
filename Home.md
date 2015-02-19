@@ -1,7 +1,7 @@
 # SmartSwitch
 The SmartSwitch is a input device for (local) network components realized with a [Spark.io Core ](https://www.spark.io/) application.
 
-The figure below illustrates the basic concept. The SmarSwitch is connected to the local area network (LAN) through 802.11 wireless LAN (WLAN). It can control devices on the local network such as SONOS speakers or bascially every connected device that can be controlled by HTTP requests. In addition it is possible to connect to IFTTT a popular internet automation platform. This enables the SmartSwitch to trigger a wide range of actions on the internet or even on internet connected devices in your home. It is also possible to make the SmarSwitch to react on events sent to/by IFTTT, eg. new Tweet, Post, E-Mail, Events on social media channels or the weather by switching LEDs on and off or (SmartSwitch mobile only) changing colors.
+The figure below illustrates the basic concept. The SmartSwitch is connected to the local area network (LAN) through 802.11 wireless LAN (WLAN). It can control devices on the local network such as SONOS speakers or bascially every connected device that can be controlled by HTTP requests. In addition it is possible to connect to IFTTT a popular internet automation platform. This enables the SmartSwitch to trigger a wide range of actions on the internet or even on internet connected devices in your home. It is also possible to make the SmarSwitch to react on events sent to/by IFTTT, eg. new Tweet, Post, E-Mail, Events on social media channels or the weather by switching LEDs on and off or (SmartSwitch mobile only) changing colors.
 
 ![smartswitch control flow](wiki/images/control.png)
 
