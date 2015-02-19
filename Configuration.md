@@ -6,11 +6,11 @@ There is a python script that generates C code.
 
 Basically you can execute every piece of C code from here. The main idea is to have some client plugins within the clients folder.
 
-From here on, for the python script to work, you have to follow strict naming rules:
+From here on, for the python script to work, you have to follow some rules and naming conventions:
 
-1. every client es below clients/
-2. every clients .h file is placed in a folder clients/CLASSNAME
-3. every clients header must be named as the class described in it
+1. every clients implementation has to be placed in a folder within the clients/ folder
+2. every clients implementation folder (containig the .h file) has to named same as the class (eg clients/CLASSNAME/..)
+3. every clients header must be named after the class described in it (resulting path: clients/CLASSNAME/classname.h)
 
 # Adding devices
 
@@ -21,7 +21,7 @@ Here the following rules have to be applied:
 2. The "_" seperates a unique identifier and the class name: foobar_CLASSNAME
 
 
-For configuration of IP and Port you can specifiy them in a dictionary. If you do so, you have to implement setIP() and setPort() accordingly.
+For configuration of IP and Port you can specify them in a dictionary. If you do so, you have to implement setIP() and setPort() accordingly.
 
 # Associating actions to events
 
@@ -30,6 +30,6 @@ Within the "btns" dict you can associate any C code with the defined Actions a u
 You can also call methods of your devices specifided above. 
 To do so just call for example: foobar_CLASSNAME.someMethod();
 
-ATTENTION: Semicolons are needed, this allows you to associate more than one command with an event.
+ATTENTION: It is C-Code, so the Semicolons are needed. We decided to go this way and not adding them automatically as this allows you to associate more than one command with an event.
 
 
