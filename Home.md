@@ -10,7 +10,8 @@ The figure below illustrates the basic concept. The SmartSwitch is connected to 
 
 We created two hardware versions. The SmartSwitch MOBILE, which comes in a custom made laser cut case with four soft buttons and RGB LEDs. The SmartSwitch WALL is basically a modification of a GIRA System 55 compatible actuator usually used in KNX/EIB based home automation installations. 
 
-![smartswitch hardware](wiki/images/hardware.png)  
+![smartswitch hardware](wiki/images/hardware.png) 
+![smartswitch control flow](wiki/images/smartswitch_images.png) 
 
 ### Components
 
