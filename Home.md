@@ -1,7 +1,19 @@
 # SmartSwitch
 The SmartSwitch is a input device for (local) network components realized with a [Spark.io Core ](https://www.spark.io/) application.
 
+The figure below illustrates the basic concept. The SmarSwitch is connected to the local area network (LAN) through 802.11 wireless LAN (WLAN). It can control devices on the local network such as SONOS speakers or bascially every connected device that can be controlled by HTTP requests. In addition it is possible to connect to IFTTT a popular internet automation platform. This enables the SmartSwitch to trigger a wide range of actions on the internet or even on internet connected devices in your home. It is also possible to make the SmarSwitch to react on events sent to/by IFTTT, eg. new Tweet, Post, E-Mail, Events on social media channels or the weather by switching LEDs on and off or (SmartSwitch mobile only) changing colors.
+
+![smartswitch control flow](images/control.png)
+
+
 ## Hardware
+
+We created two hardware versions. The SmartSwitch MOBILE, which comes in a custom made laser cut case with four soft buttons and RGB LEDs. The SmartSwitch WALL is basically a modification of a GIRA System 55 compatible actuator usually used in KNX/EIB based home automation installations. 
+
+![smartswitch hardware](images/hardware.png)  
+
+### Components
+
 * [Spark.io Core ](https://www.spark.io/)
   * [Documentation](https://docs.spark.io)
 * [MCP23017 SPI I/O Expander](http://www.microchip.com/wwwproducts/Devices.aspx?product=MCP23017)
@@ -13,7 +25,10 @@ The SmartSwitch is a input device for (local) network components realized with a
   * own pushbuttons and LEDs
 
 ## Functionality
-The Button are triggered with single click, double click or holding.
+
+Four button events are implemented for now: Single click, Double click or Hold click and hold.
+
+Hold fires the event continously if the button is hold down longer than a defined threshold. Hold click in contrast only fires the event once if hold down for a defined threshold.
 
 The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/).
 
@@ -29,7 +44,7 @@ Initial there are modules for the following network devices:
 * SONOS
   * Mute Control
   * Volume Control
-* Philips Hue
+* Philips Hue (not integrated yet)
   * On/Off
   * Dimm
 * RaspberryPi/local Webserver
