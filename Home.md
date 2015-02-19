@@ -14,15 +14,20 @@ We created two hardware versions. The SmartSwitch MOBILE, which comes in a custo
 
 ### Components
 
-* [Spark.io Core ](https://www.spark.io/)
+* 1 × [Spark.io Core ](https://www.spark.io/)
   * [Documentation](https://docs.spark.io)
-* [MCP23017 SPI I/O Expander](http://www.microchip.com/wwwproducts/Devices.aspx?product=MCP23017)
+* 1 × [MCP23017 I2C I/0 Expander](http://www.microchip.com/wwwproducts/Devices.aspx?product=MCP23017)
   * [Datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/21952b.pdf)
-* Pushbuttons and LEDs
-  * ButtonPad on the SmartSwitch PCB with WS2812B LEDs 
-    * [WS2812B Datasheet] (http://www.adafruit.com/datasheets/WS2812B.pdf)
-  * GIRA Buttons (http://katalog.gira.de/de_DE/datenblatt.html?id=571789)
-  * own pushbuttons and LEDs
+* 2 × 4,7K Ohm Resistor
+  * I2C Pullup on Spark
+* For the SmartSwitch with the Button Pad
+  * 1 ×	[Button Pad Silicon Rubber](https://www.sparkfun.com/products/7836)
+  * 4 ×	WS2812B LEDs
+    * [Datasheet] (http://www.adafruit.com/datasheets/WS2812B.pdf)
+* Gira Buttons
+  * [GIRA Buttons Panel](http://katalog.gira.de/de_DE/datenblatt.html?id=571789)
+  * 6 ×	3K Ohm Resistor
+    * for the LEDs    
 
 ## Functionality
 
@@ -33,6 +38,8 @@ Hold fires the event continously if the button is hold down longer than a define
 The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/).
 
 * WS2812B LEDs:
+
+        curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"
 
         curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"
 * normal LEDs: 
