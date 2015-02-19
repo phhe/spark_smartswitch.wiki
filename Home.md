@@ -55,7 +55,9 @@ Initial there are modules for the following network devices:
 It is possible to create a own module to connect the Buttons to.
 
 
-## [[Configuration|Configuration]]
+## Configuration
+
+The configuration of the SmartSwitch is done right within the firmware. Settings are made in a JSON based configuration file which is compiled into C code when the make command is called. The compiled firmware and new configuration can be uploaded to the SmartSwitch through the spark cloud over the air or via USB. For details on how to configure your SmartSwitch see [[Configuration|Configuration]].
 
 # SmartSwitch PCB
 Eagle Files are available at [https://github.com/Trekky12/SmartSwitchPCB](https://github.com/Trekky12/SmartSwitchPCB)
