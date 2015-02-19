@@ -63,7 +63,7 @@ In progress:
   * Dimm  
 
 ### Create own Module
-It is possible to create a own module to connect the Buttons. The path for own modules is described in [[Configuration|Configuration]].
+It is possible to create a own clients implementation for a local network device. For connecting a own client to the Buttons see [[Configuration|Configuration]].
 
 ## Configuration
 
