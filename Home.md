@@ -40,8 +40,8 @@ The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/)
 * WS2812B LEDs:
 
         curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"
-
-        curl https://api.spark.io/v1/devices/<device_id>/ledrgb -d access_token=<access_token> -d "args=<LEDNumber>,<RED Value>,<GREEN Value>,<BLUE Value>"
+        
+        curl https://api.spark.io/v1/devices/<device_id>/ledrgball -d access_token=<access_token> -d "args=<LED1_Red>,<LED1_Green>,<LED1_Blue>,<LED2_Red>,<LED2_Green>,<LED2_Blue>,<LED3_Red>,<LED3_Green>,<LED3_Blue>,<LED4_Red>,<LED4_Green>,<LED4_Blue>"
 * normal LEDs: 
 
         curl https://api.spark.io/v1/devices/<device_id>/led -d access_token=<access_token> -d "args=<LEDNumber>,<HIGH or LOW>"
@@ -51,21 +51,22 @@ Initial there are modules for the following network devices:
 * SONOS
   * Mute Control
   * Volume Control
-* Philips Hue (not integrated yet)
-  * On/Off
-  * Dimm
 * RaspberryPi/local Webserver
   * send Request to server
   * read Request from server
+ 
+In progress:
+* Philips Hue
+  * On/Off
+  * Dimm  
 
 ### Create own Module
-It is possible to create a own module to connect the Buttons to.
-
+It is possible to create a own module to connect the Buttons. The path for own modules is described in [[Configuration|Configuration]].
 
 ## Configuration
 
 The configuration of the SmartSwitch is done right within the firmware. Settings are made in a JSON based configuration file which is compiled into C code when the make command is called. The compiled firmware and new configuration can be uploaded to the SmartSwitch through the spark cloud over the air or via USB. For details on how to configure your SmartSwitch see [[Configuration|Configuration]].
 
-# SmartSwitch PCB
-Eagle Files are available at [https://github.com/Trekky12/SmartSwitchPCB](https://github.com/Trekky12/SmartSwitchPCB)
+# SmartSwitch PCB and Case
+Eagle Files for the PCB and svg files for the case are available at [https://github.com/Trekky12/SmartSwitchPCB](https://github.com/Trekky12/SmartSwitchPCB)
 ![](https://raw.githubusercontent.com/Trekky12/SmartSwitchPCB/master/SmartSwitch.png)
