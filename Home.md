@@ -32,11 +32,11 @@ We created two hardware versions. The SmartSwitch MOBILE, which comes in a custo
 
 ## Functionality
 
-Four button events are implemented for now: Single click, Double click or Hold click and hold.
+Four button events are implemented for now: Single click, Double click, Hold click and Hold.
 
-Hold fires the event continously if the button is hold down longer than a defined threshold. Hold click in contrast only fires the event once if hold down for a defined threshold.
+Hold fires the event continously if the button is hold down longer than a defined threshold. Hold click in contrast only fires the event once if button is hold down for a defined threshold.
 
-The LEDs can be controled by the [Spark.IO Cloud API](http://docs.spark.io/api/).
+The LEDs can be controlled by the [Spark.IO Cloud API](http://docs.spark.io/api/):
 
 * WS2812B LEDs:
 
